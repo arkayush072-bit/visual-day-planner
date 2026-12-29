@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Visual Day Planner",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "day_planner",
+      "justMyCode": true
+    }
+  ]
+}
